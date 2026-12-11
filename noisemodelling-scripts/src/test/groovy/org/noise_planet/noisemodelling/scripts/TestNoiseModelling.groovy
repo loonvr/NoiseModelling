@@ -160,7 +160,7 @@ class TestNoiseModelling extends JdbcTestCase {
                 ["tableRailwayTraffic": "RAIL_TRAFFIC",
                  "tableRailwayTrack": "RAIL_SECTIONS",
                  "octaveOutput": "TRUE",
-                 "speedup": "TRUE"
+                 "speedUp": "TRUE"
                 ])
 
         // Test columns

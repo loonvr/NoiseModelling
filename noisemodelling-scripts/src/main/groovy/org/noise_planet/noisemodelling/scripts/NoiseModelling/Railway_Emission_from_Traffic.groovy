@@ -199,7 +199,10 @@ def exec(Connection connection, input) {
         octaveOutput = input['octaveOutput'] as Boolean
     }
     Boolean speedup = false;
-    if (input['speedup'] != null) {
+    // The input is declared as speedUp; the script runner only accepts declared input names
+    if (input['speedUp'] != null) {
+        speedup = input['speedUp'] as Boolean
+    } else if (input['speedup'] != null) {
         speedup = input['speedup'] as Boolean
     }
     if (speedup && !octaveOutput) {
